@@ -43,5 +43,7 @@ Chiunque puo' contribuire con frasi/battute/citazioni proprie o altrui, come ind
 	me stesso, con gli autocontributi da "Struscia la Novizia".
 
 
+
 Lussemburgo, 29 agosto 2019
+
 Pierpaolo Cira, Andrea `Zuse' Balestrero
