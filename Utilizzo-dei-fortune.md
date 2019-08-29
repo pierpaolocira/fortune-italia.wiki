@@ -1,3 +1,5 @@
+(aka "Come installare un player")
+
 # Note generali
 
 NOTA CONSOLATORIA: La lunghezza di un file di INSTALLAZIONE è inversamente proporzionale alla difficoltà dell'installazione medesima.
