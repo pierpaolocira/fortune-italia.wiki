@@ -1,16 +1,15 @@
-# Un po' di storia
-## Ideatore, primo redattore e manutentore della pagina Web:
+### Ideatore, primo redattore e manutentore della pagina Web:
 Mirco Caserta
 
-## Secondo manutentore dei file fortune italiani:
+### Secondo manutentore dei file fortune italiani:
 fortune-it@fortune-it.net (Andrea `Zuse' Balestrero)
 
-## Terzo manutentore dei file fortune italiani:
+### Terzo manutentore dei file fortune italiani:
 @pierpaolocira su github https://github.com/pierpaolocira/fortune-italia
 
 Chiunque puo' contribuire con frasi/battute/citazioni proprie o altrui, come indicato nella pagina [come contribuire](Come-contribuire) (sono altresì graditi consigli, suggerimenti, correzioni, critiche, lingotti di platino, ecc.).
 
-# Un ringraziamento particolare va fatto a:
+### Un ringraziamento particolare va fatto a:
 	gli assidui frequentatori dei newsgroup alt.humor.*, it.hobby.umorismo,
 		it.reticiviche.bologna.barzellette e gruppi afferenti;
 	le pagine di Marco Mex, con il meglio di quanto circola sul newsgroup
@@ -43,5 +42,6 @@ Chiunque puo' contribuire con frasi/battute/citazioni proprie o altrui, come ind
 	mia mamma che mi ha fatto studiare inglese;
 	me stesso, con gli autocontributi da "Struscia la Novizia".
 
-                                                      Lussemburgo, 29 agosto 2019
-                                                      Pierpaolo Cira, Andrea `Zuse' Balestrero
+
+Lussemburgo, 29 agosto 2019
+Pierpaolo Cira, Andrea `Zuse' Balestrero
