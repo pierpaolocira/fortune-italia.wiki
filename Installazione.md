@@ -1,10 +1,10 @@
 # Note generali
 
-NOTA CONSOLATORIA: La lunghezza di un file di INSTALLAZIONE è inversamente proporzionale alla difficolta` dell'installazione medesima.
+NOTA CONSOLATORIA: La lunghezza di un file di INSTALLAZIONE è inversamente proporzionale alla difficoltà dell'installazione medesima.
 
 NOTA DI PREAMBOLO: Prima di procedere, leggere il file COPYING.
 
-NOTA MORALE: L'installazione del file con suffisso "-o" (i quali NON SONO CODIFICATI in alcun modo - ne` con ROT-13 ne` con altro -, e quindi risultano immediatamente leggibili) comporta successivamente la visualizzazione di messaggi contenenti parolacce, frasi o situazioni "sporche" o considerate potenzialmente o effettivamente immorali, offensive o blasfeme, anche a sfondo sessuale o razzista. Installate tali file SOLAMENTE se voi (ed i vostri utenti) siete sicuri di essere TOTALMENTE immuni da qualunque tipo di offesa verbale. In caso contrario, EVITATE l'installazione dei file con suffisso "-o".
+NOTA MORALE: L'installazione del file con suffisso "-o" (i quali NON SONO CODIFICATI in alcun modo - né con ROT-13 né con altro -, e quindi risultano immediatamente leggibili) comporta successivamente la visualizzazione di messaggi contenenti parolacce, frasi o situazioni "sporche" o considerate potenzialmente o effettivamente immorali, offensive o blasfeme, anche a sfondo sessuale o razzista. Installate tali file SOLAMENTE se voi (ed i vostri utenti) siete sicuri di essere TOTALMENTE immuni da qualunque tipo di offesa verbale. In caso contrario, EVITATE l'installazione dei file con suffisso "-o".
 
 NOTA SUGLI AGGIORNAMENTI: Se state aggiornando una precedente installazione di fortune-it, prima dovere rimuovere manualmente i vecchi file: "italia", "italia.dat", "zozzital", "zozzital.dat". I nuovi file sono stati chiamati con nomi diversi, quindi i vecchi file vanno cancellati esplicitamente a mano. Per semplicita` di gestione, non sono previste patch ".diff" pubbliche.
 
@@ -14,11 +14,7 @@ NOTA IMPORTANTE: Per l'installazione convenzionale dei fortune bisogna essere lo
 
 NOTA SULLE DISTRIBUZIONI DI LINUX: Le procedure di installazione qui riportate si riferiscono ad un sistema Linux derivante da una distribuzione RedHat/Mandrake, in cui i file di fortune sono contenuti nella directory "/usr/share/games/fortunes/". Non e` cosi` in tutte le distribuzioni (provate "man fortune", se lo avete).
 
-NOTA SUI PREREQUISITI: Occorre che sia preinstallato un pacchetto software fortune inglese (es.: "fortune-mod"), affinche` sul sistema siano disponibili i comandi "fortune" e "strfile". In alternativa, potete sempre rintracciare su Internet i sorgenti dei comandi "fortune" e "strfile" e compilarveli, evitando in tal modo l'installazione dei fortune in inglese...). Chi ha i fortune in inglese, comunque, potra` cancellare (da "/usr/share/games/fortunes/" o simili) tali fortune, affinche` sul sistema rimangano soltanto quelli in italiano.
-
-NOTA EXTRA-LINUX: A patto che abbiate un programma "fortune" analogo a quello in Linux (sono reperibili i sorgenti), i fortune-it possono essere installati ovunque, sia sui vari Unix che su MS-DOS/Windows, Amiga, Macintosh, OS/2, MSX, VIC20, ecc. (nessun porting e` previsto per le centraline d'iniezione elettroniche automobilistiche fabbricate prima del 1996...). :-)
-
-NOTA DI (IN)COMPATIBILITA` CON MICRO$OFT WINDOW$: Qualsiasi installazione si scelga, non serve fare il reboot della macchina. :-)
+NOTA SUI PREREQUISITI: Occorre che sia preinstallato un pacchetto software fortune inglese (es.: "fortune-mod"), affinché sul sistema siano disponibili i comandi "fortune" e "strfile". In alternativa, potete sempre rintracciare su Internet i sorgenti dei comandi "fortune" e "strfile" e compilarveli, evitando in tal modo l'installazione dei fortune in inglese...). Chi ha i fortune in inglese, comunque, potra` cancellare (da "/usr/share/games/fortunes/" o simili) tali fortune, affinché sul sistema rimangano soltanto quelli in italiano.
 
 NOTA FUTILE: Se vi rimane tempo, e se siete collegati ad Internet, segnalatemi in mailbox (a fortune-it@fortune-it.net, vedi sotto la sintassi preferita) che avete installato i fortune in italiano. Cio` non vuole assolutamente comportare alcun tipo di monitoraggio spionistico stile "Grande Fratello", ne` puo` in alcun modo compromettere la sicurezza del vostro sistema. Serve solamente come "incoraggiamento morale" a proseguire: se vediamo che molta gente usa i nostri fortune, sara` piu` facile e gratificante continuare ad aggiornare questo package... :-)
 
@@ -92,10 +88,8 @@ Finito! Rimuovere fortune-it-1.99.tar.gz e la directory fortune-it-1.99 .
 Spedire una mail a fortune-it@fortune-it.net, con: "Subject: INSTALLATO fortune-it ONE-USER" e body vuoto, per segnalare 	l'avvenuta installazione monoutente;  e/o: "Subject: AGGIORNAMENTI fortune-it" e body vuoto, per ricevere in 	mailbox un avviso di disponibilita` di nuove release.
 
 
-# Installazione su Windows
+# Installazione su sistemi non Linux (Windows, MacOS)
 
-TODO
+A patto che abbiate un programma "fortune" analogo a quello in Linux (sono reperibili i sorgenti), i fortune-it possono essere installati ovunque, sia sui vari Unix che su MS-DOS/Windows, Amiga, Macintosh, OS/2, MSX, VIC20, ecc. (nessun porting e` previsto per le centraline d'iniezione elettroniche automobilistiche fabbricate prima del 1996...). :-)
 
-# Installazione su MacOS
-
-TODO
+NOTA DI (IN)COMPATIBILITA` CON MICRO$OFT WINDOW$: Qualsiasi installazione si scelga, non serve fare il reboot della macchina. :-)
