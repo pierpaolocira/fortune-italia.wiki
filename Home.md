@@ -5,3 +5,5 @@ Questo repository vorrebbe essere una versione sempre aggiornata dalla comunità
 
 Quindi attenzione: stiamo parlando solo del database e non dei player, che sono dei progetti/prodotti a parte.
 
+# In lungo
+Guardate le pagine sulla destra, magari partendo da ["A proposito..."](A-proposito...).
