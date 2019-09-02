@@ -71,7 +71,17 @@ Finito! Rimuovere fortune-it-1.99.tar.gz e la directory fortune-it-1.99 .
 
 Spedire una mail a fortune-it@fortune-it.net, con: "Subject: INSTALLATO fortune-it ONE-USER" e body vuoto, per segnalare l'avvenuta installazione monoutente;  e/o: "Subject: AGGIORNAMENTI fortune-it" e body vuoto, per ricevere in 	mailbox un avviso di disponibilita` di nuove release.
 
-## Installazione su sistemi non Linux (Windows, MacOS, Android, iOS)
+## Installazione su MacOS
+
+Per installare fortune su MacOSX ci sono vari modi.
+
+1. Se si dispone di `port`, semplicemente digitare da un terminale:
+`port install fortune`
+
+2. La procedura è molto diversa se invece si preferisce usare `brew` :), perché dal terminale bisognerà digitare:
+`brew install fortune`
+
+## Installazione su altri sistemi
 
 A patto che abbiate un programma "fortune" analogo a quello in Linux (sono reperibili i sorgenti), i fortune-it possono essere installati ovunque, sia sui vari Unix che su MS-DOS/Windows, Amiga, Macintosh, OS/2, MSX, VIC20, ecc. (nessun porting e` previsto per le centraline d'iniezione elettroniche automobilistiche fabbricate prima del 1996...). :-)
 
