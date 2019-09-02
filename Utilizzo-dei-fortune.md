@@ -58,10 +58,14 @@ Copiare i file dalla sottodirectory "testi" (tralasciando i file con estensione 
 ` mkdir ~/.fortunes cd testi cp -v * ~/.fortunes`
 
 Generare i file ".dat" che indicizzano i fortune:
-` cd ~/.fortunes for SINGOLOFILE in * ; do strfile $SINGOLOFILE ; done`
+```
+cd ~/.fortunes for SINGOLOFILE in * ; do strfile $SINGOLOFILE ; done
+```
 
 Aggiungere il comando
-` fortune ~/.fortunes`
+```
+fortune ~/.fortunes`
+```
 
 al proprio file "~/.bash_profile" (se si usa la "bash" come shell di login) od a "~/.login" (se si usa la "csh", "tcsh" o derivate come shell di login), avendo cura di eliminare dai suddetti file la precedente chiamata "fortune".
 Se il file di inizializzazione corrispondente alla vostra shell di login non esiste, andra` creato, copiandolo da quello di sistema comune per tutti gli utenti, eseguito di default ("/etc/profile" o "/etc/login" rispettivamente).
@@ -76,13 +80,15 @@ Spedire una mail a fortune-it@fortune-it.net, con: "Subject: INSTALLATO fortune-
 Per installare fortune su MacOSX ci sono vari modi.
 
 1. Se si dispone di `port`, semplicemente digitare da un terminale:
+
 `port install fortune`
 
 2. La procedura è molto diversa se invece si preferisce usare `brew` :), perché dal terminale bisognerà digitare:
+
 `brew install fortune`
 
 ## Installazione su altri sistemi
 
-A patto che abbiate un programma "fortune" analogo a quello in Linux (sono reperibili i sorgenti), i fortune-it possono essere installati ovunque, sia sui vari Unix che su MS-DOS/Windows, Amiga, Macintosh, OS/2, MSX, VIC20, ecc. (nessun porting e` previsto per le centraline d'iniezione elettroniche automobilistiche fabbricate prima del 1996...). :-)
+A patto che abbiate un programma "fortune" analogo a quello in Linux (sono reperibili i sorgenti), i fortune-it possono essere installati ovunque, sia sui vari Unix che su Windows, Amiga, MSX, VIC20, ecc. (nessun porting e` previsto per le centraline d'iniezione elettroniche automobilistiche fabbricate prima del 1996...). :-)
 
 NOTA DI (IN)COMPATIBILITA` CON MICRO$OFT WINDOW$: Qualsiasi installazione si scelga, non serve fare il reboot della macchina. :-)
