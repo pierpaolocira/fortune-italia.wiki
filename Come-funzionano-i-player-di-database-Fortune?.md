@@ -1,5 +1,3 @@
-## Nota: come funzionano i player di database Fortune?
-
 Fortune nasca come un programma a riga di comando che estrae una frase a caso da un file. Esempio
 
     fortune
